@@ -1,7 +1,7 @@
 {
   "source": "busuanzi",
   "site_url": "https://yonghao-tan.github.io/",
-  "updated_at": "2026-12-05T08:37:51+00:00",
+  "updated_at": "2026-12-06T08:23:28+00:00",
   "records": [
     {
       "date": "2026-03-03",
@@ -1454,6 +1454,12 @@
       "site_pv": 527,
       "site_uv": 464,
       "page_pv": 527
+    },
+    {
+      "date": "2026-12-06",
+      "site_pv": 528,
+      "site_uv": 465,
+      "page_pv": 528
     }
   ]
 }
